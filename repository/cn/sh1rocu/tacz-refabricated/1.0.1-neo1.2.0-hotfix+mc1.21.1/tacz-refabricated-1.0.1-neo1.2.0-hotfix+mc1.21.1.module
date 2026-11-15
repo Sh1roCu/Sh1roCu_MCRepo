@@ -1,0 +1,221 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "cn.sh1rocu",
+    "module": "tacz-refabricated",
+    "version": "1.0.1-neo1.2.0-hotfix+mc1.21.1",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.4.0"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 21,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "fuzs.forgeconfigapiport",
+          "module": "forgeconfigapiport-fabric",
+          "version": {
+            "requires": "21.1.4"
+          }
+        },
+        {
+          "group": "dev.ryanhcode.sable",
+          "module": "sable-fabric-1.21.1",
+          "version": {
+            "requires": "2.0.6"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "tacz-refabricated-1.0.1-neo1.2.0-hotfix+mc1.21.1.jar",
+          "url": "tacz-refabricated-1.0.1-neo1.2.0-hotfix+mc1.21.1.jar",
+          "size": 69035215,
+          "sha512": "94267c4e991501deb16be184658f09562b9904103a9d7adfdf21c06a12782b17cbae184bfa7960ba76d67fac883fbe0cb6845faa82988b0182e4022e6cb39e00",
+          "sha256": "7bac9734400fcef889efdba8b9aeedd7ef9582ba3d1311de439eb03c40620a45",
+          "sha1": "442c13967e464892da45abb3a4c35d09872a6d2d",
+          "md5": "e37993df78ec439eacc143eae6390c20"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 21,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "com.maydaymemory",
+          "module": "mae",
+          "version": {
+            "requires": "1.1.4"
+          },
+          "excludes": [
+            {
+              "group": "com.google.code.findbugs",
+              "module": "jsr305"
+            },
+            {
+              "group": "it.unimi.dsi",
+              "module": "fastutil"
+            },
+            {
+              "group": "org.joml",
+              "module": "joml"
+            }
+          ]
+        },
+        {
+          "group": "org.apache.commons",
+          "module": "commons-math3",
+          "version": {
+            "requires": "3.6.1"
+          }
+        },
+        {
+          "group": "com.github.FiguraMC.luaj",
+          "module": "luaj-core",
+          "version": {
+            "requires": "3.0.8-figura"
+          },
+          "excludes": [
+            {
+              "group": "org.apache.commons",
+              "module": "commons-lang3"
+            }
+          ]
+        },
+        {
+          "group": "com.github.FiguraMC.luaj",
+          "module": "luaj-jse",
+          "version": {
+            "requires": "3.0.8-figura"
+          },
+          "excludes": [
+            {
+              "group": "org.apache.commons",
+              "module": "commons-lang3"
+            }
+          ]
+        },
+        {
+          "group": "org.apache.bcel",
+          "module": "bcel",
+          "version": {
+            "requires": "6.6.1"
+          },
+          "excludes": [
+            {
+              "group": "org.apache.commons",
+              "module": "commons-lang3"
+            }
+          ]
+        },
+        {
+          "group": "fuzs.forgeconfigapiport",
+          "module": "forgeconfigapiport-fabric",
+          "version": {
+            "requires": "21.1.4"
+          }
+        },
+        {
+          "group": "dev.ryanhcode.sable",
+          "module": "sable-fabric-1.21.1",
+          "version": {
+            "requires": "2.0.6"
+          }
+        },
+        {
+          "group": "net.fabricmc",
+          "module": "fabric-loader",
+          "version": {
+            "requires": "0.17.2"
+          }
+        },
+        {
+          "group": "net.fabricmc.fabric-api",
+          "module": "fabric-api",
+          "version": {
+            "requires": "0.116.5+1.21.1"
+          }
+        },
+        {
+          "group": "libs",
+          "module": "simplebedrockmodel-fabric",
+          "version": {
+            "requires": "2.6.3+mc1.21.1"
+          }
+        },
+        {
+          "group": "org.ladysnake.cardinal-components-api",
+          "module": "cardinal-components-base",
+          "version": {
+            "requires": "6.1.2"
+          }
+        },
+        {
+          "group": "org.ladysnake.cardinal-components-api",
+          "module": "cardinal-components-entity",
+          "version": {
+            "requires": "6.1.2"
+          }
+        },
+        {
+          "group": "me.shedaniel",
+          "module": "RoughlyEnoughItems-fabric",
+          "version": {
+            "requires": "16.0.744"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "tacz-refabricated-1.0.1-neo1.2.0-hotfix+mc1.21.1.jar",
+          "url": "tacz-refabricated-1.0.1-neo1.2.0-hotfix+mc1.21.1.jar",
+          "size": 69035215,
+          "sha512": "94267c4e991501deb16be184658f09562b9904103a9d7adfdf21c06a12782b17cbae184bfa7960ba76d67fac883fbe0cb6845faa82988b0182e4022e6cb39e00",
+          "sha256": "7bac9734400fcef889efdba8b9aeedd7ef9582ba3d1311de439eb03c40620a45",
+          "sha1": "442c13967e464892da45abb3a4c35d09872a6d2d",
+          "md5": "e37993df78ec439eacc143eae6390c20"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "tacz-refabricated-1.0.1-neo1.2.0-hotfix+mc1.21.1-sources.jar",
+          "url": "tacz-refabricated-1.0.1-neo1.2.0-hotfix+mc1.21.1-sources.jar",
+          "size": 63505255,
+          "sha512": "f00f79865dddb3cf16fadd65537e08c0462ca860246463713dd761120f6608711ba0ec22b76c078931d0611e2897e2414ef995392241c0a2bc8e39656e5fda5e",
+          "sha256": "13ae42ef9a03dc7e8d3d2a065abfdc9b9a9734ea5c83c0ebb3b945d7e2974910",
+          "sha1": "8bb5b8b6a9bb13f545e01a37c0eaf23f06fdd6c4",
+          "md5": "c33abf6b6a103e86e75932a5e49e7774"
+        }
+      ]
+    }
+  ]
+}

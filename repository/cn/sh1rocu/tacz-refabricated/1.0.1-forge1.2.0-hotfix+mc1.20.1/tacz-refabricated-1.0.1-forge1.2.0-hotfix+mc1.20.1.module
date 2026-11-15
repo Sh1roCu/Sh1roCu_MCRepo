@@ -1,0 +1,200 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "cn.sh1rocu",
+    "module": "tacz-refabricated",
+    "version": "1.0.1-forge1.2.0-hotfix+mc1.20.1",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.14.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 17,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "fuzs.forgeconfigapiport",
+          "module": "forgeconfigapiport-fabric",
+          "version": {
+            "requires": "8.0.2"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "tacz-refabricated-1.0.1-forge1.2.0-hotfix+mc1.20.1.jar",
+          "url": "tacz-refabricated-1.0.1-forge1.2.0-hotfix+mc1.20.1.jar",
+          "size": 68817085,
+          "sha512": "967a67aa29baccb441427f2556a845eec6f5f547f54070544243ae0e545e884fc7866f67be607170ada770326a8d503f526c514d1dde67737b3a823db953cda4",
+          "sha256": "06f10ed61b5044823afdb0a54e77123c0888a05852c80e1571f39bf87ef65df8",
+          "sha1": "8fac3a59f25517e4ab6b7ce1bca4e6556fe22796",
+          "md5": "6cb20535e369390bc492ad2121c18639"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 17,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "com.maydaymemory",
+          "module": "mae",
+          "version": {
+            "requires": "1.1.4"
+          },
+          "excludes": [
+            {
+              "group": "com.google.code.findbugs",
+              "module": "jsr305"
+            },
+            {
+              "group": "it.unimi.dsi",
+              "module": "fastutil"
+            },
+            {
+              "group": "org.joml",
+              "module": "joml"
+            }
+          ]
+        },
+        {
+          "group": "org.apache.commons",
+          "module": "commons-math3",
+          "version": {
+            "requires": "3.6.1"
+          }
+        },
+        {
+          "group": "com.github.FiguraMC.luaj",
+          "module": "luaj-core",
+          "version": {
+            "requires": "3.0.8-figura"
+          },
+          "excludes": [
+            {
+              "group": "org.apache.commons",
+              "module": "commons-lang3"
+            }
+          ]
+        },
+        {
+          "group": "com.github.FiguraMC.luaj",
+          "module": "luaj-jse",
+          "version": {
+            "requires": "3.0.8-figura"
+          },
+          "excludes": [
+            {
+              "group": "org.apache.commons",
+              "module": "commons-lang3"
+            }
+          ]
+        },
+        {
+          "group": "org.apache.bcel",
+          "module": "bcel",
+          "version": {
+            "requires": "6.6.1"
+          },
+          "excludes": [
+            {
+              "group": "org.apache.commons",
+              "module": "commons-lang3"
+            }
+          ]
+        },
+        {
+          "group": "fuzs.forgeconfigapiport",
+          "module": "forgeconfigapiport-fabric",
+          "version": {
+            "requires": "8.0.2"
+          }
+        },
+        {
+          "group": "net.fabricmc",
+          "module": "fabric-loader",
+          "version": {
+            "requires": "0.17.2"
+          }
+        },
+        {
+          "group": "net.fabricmc.fabric-api",
+          "module": "fabric-api",
+          "version": {
+            "requires": "0.92.6+1.20.1"
+          }
+        },
+        {
+          "group": "libs",
+          "module": "simplebedrockmodel-fabric",
+          "version": {
+            "requires": "2.6.3+mc1.20.1"
+          }
+        },
+        {
+          "group": "dev.onyxstudios.cardinal-components-api",
+          "module": "cardinal-components-base",
+          "version": {
+            "requires": "5.2.3"
+          }
+        },
+        {
+          "group": "dev.onyxstudios.cardinal-components-api",
+          "module": "cardinal-components-entity",
+          "version": {
+            "requires": "5.2.3"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "tacz-refabricated-1.0.1-forge1.2.0-hotfix+mc1.20.1.jar",
+          "url": "tacz-refabricated-1.0.1-forge1.2.0-hotfix+mc1.20.1.jar",
+          "size": 68817085,
+          "sha512": "967a67aa29baccb441427f2556a845eec6f5f547f54070544243ae0e545e884fc7866f67be607170ada770326a8d503f526c514d1dde67737b3a823db953cda4",
+          "sha256": "06f10ed61b5044823afdb0a54e77123c0888a05852c80e1571f39bf87ef65df8",
+          "sha1": "8fac3a59f25517e4ab6b7ce1bca4e6556fe22796",
+          "md5": "6cb20535e369390bc492ad2121c18639"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "tacz-refabricated-1.0.1-forge1.2.0-hotfix+mc1.20.1-sources.jar",
+          "url": "tacz-refabricated-1.0.1-forge1.2.0-hotfix+mc1.20.1-sources.jar",
+          "size": 63780860,
+          "sha512": "2e068b112fc0aa220832346b780f03fdefb49cb2a8ad8b23e1e6edcd3fb890c25af8e268be6472339d4ff317fc72c981e3942f92dd5f3f21cb943969a6fcc136",
+          "sha256": "c08af121abe1101f3f2fac622568c202a4a3098a72001b5bf1cd9c3aa93a15bc",
+          "sha1": "d134bcfa1790c63af51415961d0225fe4a9ae211",
+          "md5": "e41db8775444d15011d378247471aa95"
+        }
+      ]
+    }
+  ]
+}
