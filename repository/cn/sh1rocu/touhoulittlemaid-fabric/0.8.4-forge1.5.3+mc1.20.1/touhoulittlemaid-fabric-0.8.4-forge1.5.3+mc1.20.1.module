@@ -1,0 +1,174 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "cn.sh1rocu",
+    "module": "touhoulittlemaid-fabric",
+    "version": "0.8.4-forge1.5.3+mc1.20.1",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.14.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 17,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "fuzs.forgeconfigapiport",
+          "module": "forgeconfigapiport-fabric",
+          "version": {
+            "requires": "8.0.2"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "touhoulittlemaid-fabric-0.8.4-forge1.5.3+mc1.20.1.jar",
+          "url": "touhoulittlemaid-fabric-0.8.4-forge1.5.3+mc1.20.1.jar",
+          "size": 29249726,
+          "sha512": "f8586df7bc50f7381025bfe85a2b1fa067bf597266b3ea6f0e57302156ca46c3f81ee617999502f73751712c4691deacd8bca46b4206ca0e6df52dec8b73a711",
+          "sha256": "2fb3efeed297b1cb4291d2beebe8d12fdcf86412f168e3b38f7a87997453645e",
+          "sha1": "027e9026521a22bf36bf1113ad6462d794f55336",
+          "md5": "f366ca5c123abb1c481ff3bb9fbb5d92"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 17,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "org.openjdk.nashorn",
+          "module": "nashorn-core",
+          "version": {
+            "requires": "15.4"
+          }
+        },
+        {
+          "group": "org.gagravarr",
+          "module": "vorbis-java-core",
+          "version": {
+            "requires": "0.8"
+          }
+        },
+        {
+          "group": "io.github.jaredmdobson",
+          "module": "concentus",
+          "version": {
+            "requires": "1.0.2"
+          }
+        },
+        {
+          "group": "com.googlecode.soundlibs",
+          "module": "mp3spi",
+          "version": {
+            "requires": "1.9.5.4"
+          }
+        },
+        {
+          "group": "org.yaml",
+          "module": "snakeyaml",
+          "version": {
+            "requires": "2.4"
+          }
+        },
+        {
+          "group": "fuzs.forgeconfigapiport",
+          "module": "forgeconfigapiport-fabric",
+          "version": {
+            "requires": "8.0.2"
+          }
+        },
+        {
+          "group": "net.fabricmc",
+          "module": "fabric-loader",
+          "version": {
+            "requires": "0.18.4"
+          }
+        },
+        {
+          "group": "net.fabricmc.fabric-api",
+          "module": "fabric-api",
+          "version": {
+            "requires": "0.92.6+1.20.1"
+          }
+        },
+        {
+          "group": "com.jamieswhiteshirt",
+          "module": "reach-entity-attributes",
+          "version": {
+            "requires": "2.4.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "touhoulittlemaid-fabric-0.8.4-forge1.5.3+mc1.20.1.jar",
+          "url": "touhoulittlemaid-fabric-0.8.4-forge1.5.3+mc1.20.1.jar",
+          "size": 29249726,
+          "sha512": "f8586df7bc50f7381025bfe85a2b1fa067bf597266b3ea6f0e57302156ca46c3f81ee617999502f73751712c4691deacd8bca46b4206ca0e6df52dec8b73a711",
+          "sha256": "2fb3efeed297b1cb4291d2beebe8d12fdcf86412f168e3b38f7a87997453645e",
+          "sha1": "027e9026521a22bf36bf1113ad6462d794f55336",
+          "md5": "f366ca5c123abb1c481ff3bb9fbb5d92"
+        }
+      ]
+    },
+    {
+      "name": "shadowRuntimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "shadowed",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "touhoulittlemaid-fabric-0.8.4-forge1.5.3+mc1.20.1-shadow.jar",
+          "url": "touhoulittlemaid-fabric-0.8.4-forge1.5.3+mc1.20.1-shadow.jar",
+          "size": 24685138,
+          "sha512": "2cec1748a3a8166ff231957894df8ff6075476e42f0ec24cd9e6bdbfb963ad18ccda7d0d3d2be57d40dca2223331726b89603b983c9730a8e4ee3a7fbd45d3f5",
+          "sha256": "f9ef4915bdfe47314e8bd5f5d5ce86df03c9e8784f8a5147f0b0c7ef7f270260",
+          "sha1": "4cd8cc0dc9a9cbd787f4c51348edf785868bea46",
+          "md5": "5718ef8bc2b42ac43abfe8844a6b2915"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "touhoulittlemaid-fabric-0.8.4-forge1.5.3+mc1.20.1-sources.jar",
+          "url": "touhoulittlemaid-fabric-0.8.4-forge1.5.3+mc1.20.1-sources.jar",
+          "size": 22256170,
+          "sha512": "2d989824ca7e912e1796b5158c81ef819610ec07bea5258c12df6f8dbae571c3a7495ceb29cbbd4e14a19e8cca07710d0bdb2304389245d758975c5556032ed3",
+          "sha256": "af3b5f776d98e2ff2a369939bb8e1d3268ede07276af7e215df6476d727b5dde",
+          "sha1": "9220def0c83e36c99ce27d984e09a5ec507b9128",
+          "md5": "c9151f67909c235e66cbd1023433e6bf"
+        }
+      ]
+    }
+  ]
+}
